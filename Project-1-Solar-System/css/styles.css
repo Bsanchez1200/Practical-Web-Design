@@ -1,0 +1,47 @@
+/* Solar System Explorer — handcrafted CSS, no libraries */
+:root{color-scheme:dark;font-family:Arial,Helvetica,sans-serif;--accent:#8c9aff;--secondary:#69d6ff}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--page-bg,#101522);color:#f5f7ff;min-height:100vh}a{color:inherit}button,input{font:inherit}button{cursor:pointer}.skip{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:12px;z-index:10}.skip:focus{left:0}.site-header{position:sticky;top:0;z-index:5;background:#080e20ee;backdrop-filter:blur(18px);border-bottom:1px solid #ffffff20}.header-inner{max-width:1240px;margin:auto;display:flex;align-items:center;gap:18px;padding:13px 22px}.brand{font-weight:900;text-decoration:none;letter-spacing:.05em;white-space:nowrap}.brand span{color:var(--accent)}nav{display:flex;gap:5px;flex-wrap:wrap;margin-left:auto}nav a{padding:8px 10px;border-radius:9px;text-decoration:none;font-size:.82rem;color:#c9d2e7}nav a:hover,nav a[aria-current=page]{background:#ffffff18;color:white;outline-offset:2px}.container{max-width:1180px;margin:auto;padding:35px 22px 75px}.eyebrow{text-transform:uppercase;letter-spacing:.22em;color:var(--secondary);font-size:.8rem;font-weight:bold}.hero{display:grid;grid-template-columns:1fr 1.05fr;align-items:center;gap:45px;min-height:450px}.hero h1{font-size:clamp(3rem,6vw,5.6rem);letter-spacing:-.06em;line-height:1.04;margin:15px 0 18px}.hero p{font-size:1.18rem;color:#c9d4e9;line-height:1.75;max-width:570px}.gradient{color:var(--secondary)}.hero-image{width:100%;aspect-ratio:1.6;object-fit:cover;border-radius:24px;border:1px solid #ffffff2c;box-shadow:0 24px 80px #0008}.pill{display:inline-block;background:#ffffff10;border:1px solid #ffffff2b;padding:10px 15px;border-radius:99px;font-size:.85rem;color:#dce6ff}.section-title{font-size:2rem;margin:45px 0 18px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.fact,.panel,.photo{background:#111b30cc;border:1px solid #ffffff1c;border-radius:20px;padding:22px}.fact strong{color:var(--secondary);font-size:1.1rem}.fact p{line-height:1.6;color:#d4deee;margin-bottom:0}.photo{padding:9px;margin:0}.photo img{width:100%;height:290px;object-fit:cover;border-radius:13px}.photo figcaption{padding:10px;color:#b9c9e2;font-size:.87rem}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px}.panel h3{margin-top:0;font-size:1.45rem}.panel p{line-height:1.7;color:#d3dff0}.controls{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}.btn{border:0;border-radius:12px;background:var(--accent);color:#07101d;padding:12px 20px;font-weight:800}.btn.secondary{background:#24334f;color:#f6f8ff}.btn:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--secondary);outline-offset:3px}.output{min-height:50px;padding:14px;border-radius:12px;background:#07101c;border:1px solid #ffffff25;color:#e3f5ff}.input{width:100%;max-width:280px;padding:12px;background:#081224;color:#fff;border:1px solid #7e92b3;border-radius:10px}.interactive-planet{width:130px;height:130px;border-radius:50%;margin:20px auto;background:radial-gradient(circle at 30% 25%,var(--secondary),var(--accent) 55%,#17223b);box-shadow:0 0 45px #ffffff25}.spinning{animation:spin 3s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.hidden{display:none!important}.modal-backdrop{position:fixed;inset:0;background:#000b;z-index:9;display:grid;place-items:center;padding:18px}.modal-box{max-width:470px;width:100%;background:#17243b;border:1px solid #ffffff35;border-radius:22px;padding:25px}.day{background:#e2f3ff;color:#12213a}.day .panel,.day .fact,.day .photo{background:#ffffffed;color:#13233a;border-color:#8292aa}.day .panel p,.day .fact p{color:#273e5b}.day .output{color:white}footer{padding:25px;text-align:center;border-top:1px solid #ffffff20;color:#a9b7d0;font-size:.85rem}@media(max-width:850px){.header-inner{display:block}.brand{display:block;margin-bottom:12px}nav{margin:0}.hero{grid-template-columns:1fr;gap:16px}.grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.grid,.two-col{grid-template-columns:1fr}.container{padding:25px 15px 60px}.hero h1{font-size:3.2rem}nav a{font-size:.75rem;padding:7px}.photo img{height:220px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;scroll-behavior:auto!important}}
+/* Homepage-only landscape banner: text follows the image naturally. */
+.home-hero{display:flex;flex-direction:column;align-items:stretch;gap:25px;min-height:0}
+.home-hero>.home-heading{order:1;width:100%}
+.home-hero>.home-copy{order:3;width:100%}
+.home-hero>.hero-image{order:2;display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center;border-radius:20px}
+.home-hero h1{font-size:clamp(2.5rem,5vw,4.5rem)}
+.home-hero p{max-width:850px}
+@media(max-width:560px){.home-hero{gap:20px}.home-hero>.hero-image{aspect-ratio:16/9;border-radius:12px}}
+
+/* Home heading above the landscape banner; introduction below. */
+.home-heading h1{margin:0}
+
+/* Consistent square hero-photo crops across all nine celestial-body pages. */
+.hero-image.planet-portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center;
+  background: #090a0e;
+}
+
+
+/* Numbered Quick Facts table: matches the provided two-column reference. */
+.facts-table-scroll{width:100%;overflow-x:auto}
+.facts-table{width:100%;border-collapse:collapse;table-layout:fixed;background:var(--page-bg,#101522);color:#dedede;font-size:clamp(1rem,1.7vw,1.4rem);line-height:1.35}
+.facts-table th,.facts-table td{border:2px solid #5b5b5b;padding:10px 12px;text-align:left;vertical-align:top}
+.facts-table th{width:45%;font-weight:700;white-space:nowrap}
+.facts-table td{font-weight:500;overflow-wrap:break-word}
+@media(max-width:560px){.facts-table{font-size:1rem}.facts-table th,.facts-table td{padding:9px 8px}.facts-table th{width:30%}}
+
+/* Square corners for all website photographs and their gallery frames. */
+.hero-image, .hero-image.planet-portrait, .home-hero > .hero-image, .photo, .photo img {
+  border-radius: 0;
+}
+
+/* Square corners throughout the Interactive sections, including controls and dialogs. */
+section[aria-labelledby="activity-title"] .panel,
+section[aria-labelledby="activity-title"] .output,
+section[aria-labelledby="activity-title"] .btn,
+section[aria-labelledby="activity-title"] .input,
+.modal-box, .modal-box .btn {
+  border-radius: 0;
+}

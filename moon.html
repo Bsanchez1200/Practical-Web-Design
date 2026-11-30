@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta content="width=device-width, initial-scale=1" name="viewport"/>
+        <meta content="Explore The Moon with facts, original illustrations and an interactive activity." name="description"/>
+        <title>The Moon | Brandon's Solar System Site</title>
+        <link href="css/styles.css" rel="stylesheet"/>
+    </head>
+    <body data-page="moon" style="--page-bg:#191d25;--accent:#b9c4d9;--secondary:#f1f5fc">
+        <a class="skip" href="#main">Skip to main content</a>
+
+        <header class="site-header">
+            <div class="header-inner">
+                <a class="brand" href="index.html">Brandon's <span>Solar System Site</span></a>
+                <nav aria-label="Main navigation">
+                    <a data-page="index" href="index.html">Home</a>
+                    <a data-page="sun" href="sun.html">The Sun</a>
+                    <a aria-current="page" data-page="moon" href="moon.html">The Moon</a>
+                    <a data-page="earth" href="earth.html">Earth</a>
+                    <a data-page="mercury" href="mercury.html">Mercury</a>
+                    <a data-page="venus" href="venus.html">Venus</a>
+                    <a data-page="mars" href="mars.html">Mars</a>
+                    <a data-page="jupiter" href="jupiter.html">Jupiter</a>
+                    <a data-page="saturn" href="saturn.html">Saturn</a>
+                    <a data-page="uranus" href="uranus.html">Uranus</a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="container" id="main">
+            <section class="hero">
+                <div>
+                    <h1>The Moon<br/><span class="gradient">Earth’s Neighbor</span></h1>
+                    <p>The Moon is the closest thing we have to a neighbor in outer space. It is also the force that moves the tides in our oceans.</p>
+                </div>
+                <img alt="The Moon showing bright cratered terrain and a shadowed edge" class="hero-image planet-portrait" src="images/moon-portrait.jpeg"/>
+            </section>
+
+            <section aria-labelledby="facts-title">
+                <h2 class="section-title" id="facts-title">Quick Facts</h2>
+                <div class="facts-table-scroll">
+                    <table aria-label="Quick Facts" class="facts-table">
+                        <tbody>
+                            <tr>
+                                <th scope="row"># 1:</th>
+                                <td>The Moon is Earth’s only natural satellite.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row"># 2:</th>
+                                <td>Its average distance from Earth is about 384,400 km.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row"># 3:</th>
+                                <td>Its diameter is approximately 3,475 km.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row"># 4:</th>
+                                <td>One orbit around Earth takes about 27.3 days.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row"># 5:</th>
+                                <td>The same side generally faces Earth due to tidal locking.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row"># 6:</th>
+                                <td>Its surface gravity is about one-sixth of Earth’s.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section aria-labelledby="gallery-title">
+                <h2 class="section-title" id="gallery-title">Photo Gallery</h2>
+                <div class="two-col">
+                    <figure class="photo">
+                        <img alt="Lunar surface with Earth appearing above the horizon and tracks in the foreground" height="750" loading="lazy" src="images/moon-gallery-1.jpg" width="1200"/>
+                        <figcaption>Earth above the lunar surface</figcaption>
+                    </figure>
+                    <figure class="photo">
+                        <img alt="Astronaut standing on the Moon beside the United States flag" height="750" loading="lazy" src="images/moon-gallery-2.jpg" width="1200"/>
+                        <figcaption>Astronaut on the Moon</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section aria-labelledby="activity-title">
+                <h2 class="section-title" id="activity-title">Interactive</h2>
+                <div class="panel">
+                    <h3>Moon phase explorer</h3>
+                    <label for="phase">Choose a lunar phase:</label>
+                    <br/>
+                    <input id="phase" max="7" min="0" type="range" value="0"/>
+                    <p id="phase-name">New Moon</p>
+                    <div class="controls">
+                        <button class="btn" id="action" type="button">Explain this phase</button>
+                    </div>
+                    <div aria-live="polite" class="output" id="result" role="status"></div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            Brandon's Solar System Site · CSCI 39548 · Built with HTML, CSS & JavaScript
+        </footer>
+
+        <script defer="" src="js/script.js"></script>
+    </body>
+</html>

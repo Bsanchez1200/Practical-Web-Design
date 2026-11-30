@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta content="width=device-width, initial-scale=1" name="viewport"/>
+        <meta content="Explore Solar System with facts, original illustrations and an interactive activity." name="description"/>
+        <title>Home | Brandon's Solar System Site</title>
+        <link href="css/styles.css" rel="stylesheet"/>
+    </head>
+    <body data-page="index" style="--page-bg:#101522;--accent:#7c8cff;--secondary:#39d9ff">
+        <a class="skip" href="#main">Skip to main content</a>
+
+        <header class="site-header">
+            <div class="header-inner">
+                <a class="brand" href="index.html">Brandon's <span>Solar System Site</span></a>
+                <nav aria-label="Main navigation">
+                    <a aria-current="page" data-page="index" href="index.html">Home</a>
+                    <a data-page="sun" href="sun.html">The Sun</a>
+                    <a data-page="moon" href="moon.html">The Moon</a>
+                    <a data-page="earth" href="earth.html">Earth</a>
+                    <a data-page="mercury" href="mercury.html">Mercury</a>
+                    <a data-page="venus" href="venus.html">Venus</a>
+                    <a data-page="mars" href="mars.html">Mars</a>
+                    <a data-page="jupiter" href="jupiter.html">Jupiter</a>
+                    <a data-page="saturn" href="saturn.html">Saturn</a>
+                    <a data-page="uranus" href="uranus.html">Uranus</a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="container" id="main">
+            <section class="hero home-hero">
+                <div class="home-heading">
+                    <h1>Brandon's Solar System Site</h1>
+                </div>
+                <div class="home-copy">
+                    <p><strong>Welcome to Brandon's Solar System Site.</strong> This site offers a guide to our solar system, covering the Sun, the Moon, and seven of the planets. As you explore each page you will be met with a variety of key facts, images, and an interactive features to help you better understand these worlds.</p>
+                </div>
+                <img alt="A Wider look…" class="hero-image" height="675" src="images/solar-system-home.jpg" width="1200"/>
+            </section>
+
+            <section aria-labelledby="facts-title">
+                <h2 class="section-title" id="facts-title">Quick Facts</h2>
+                <div class="facts-table-scroll">
+                    <table aria-label="Quick Facts" class="facts-table">
+                        <tbody>
+                            <tr>
+                                <th scope="row"># 1:</th>
+                                <td>Our solar system formed about 4.6 billion years ago.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row"># 2:</th>
+                                <td>The Sun contains about 99.8% of the solar system’s mass.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row"># 3:</th>
+                                <td>Eight planets orbit the Sun.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row"># 4:</th>
+                                <td>The four inner planets are rocky worlds.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row"># 5:</th>
+                                <td>The four outer planets are giant planets.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row"># 6:</th>
+                                <td>The Kuiper Belt extends beyond Neptune.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section aria-labelledby="gallery-title">
+                <h2 class="section-title" id="gallery-title">Photo Gallery</h2>
+                <div class="two-col">
+                    <figure class="photo">
+                        <img alt="Diagram of asteroid populations and planetary orbits, including the main asteroid belt and Trojan asteroids" height="675" loading="lazy" src="images/home-asteroid-belt.webp" width="1200"/>
+                        <figcaption>Asteroid belt and orbital populations</figcaption>
+                    </figure>
+                    <figure class="photo">
+                        <img alt="Illustration comparing the sizes of the Sun and planets, with the Sun towering above the planets" height="675" loading="lazy" src="images/home-size-comparison.jpg" width="1200"/>
+                        <figcaption>Solar system size comparison</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section aria-labelledby="activity-title">
+                <h2 class="section-title" id="activity-title">Interactive</h2>
+                <div class="panel">
+                    <h3>Cosmic destination picker</h3>
+                    <div class="controls">
+                        <button class="btn" id="action" type="button">Pick a destination</button>
+                    </div>
+                    <div aria-live="polite" class="output" id="result" role="status"></div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            Brandon's Solar System Site · CSCI 39548 · Built with HTML, CSS & JavaScript
+        </footer>
+
+        <script defer="" src="js/script.js"></script>
+    </body>
+</html>
